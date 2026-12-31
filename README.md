@@ -12,6 +12,7 @@ Software / AI Engineer in Tucumán, Argentina · final-year Information Systems 
 
 ## What I'm doing now
 
+- **Freelancing & open to opportunities** — available for remote AI Engineering, automation (n8n, agents, API integrations), and full-stack work. Book a 30-min call: [franprz.vercel.app/#booking](https://franprz.vercel.app/#booking).
 - **Full-Stack Developer (volunteer) @ Fundación Líderes de Ansenuza** (Apr 2025 – present) — leading the foundation's digital transformation: web platform and internal management tools.
 - **Studying and going deeper into AI** — agents, RAG and LLM engineering, alongside my final year of Information Systems Engineering at UTN-FRT.
 
@@ -62,5 +63,6 @@ TypeScript · JavaScript · Python · SQL · Next.js · React · Tailwind · Nes
 ## Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-franprz.vercel.app-000000?style=flat&logo=vercel)](https://franprz.vercel.app)
+[![Book a call](https://img.shields.io/badge/Book%20a%2030--min%20call-franprz.vercel.app-7aa2ff?style=flat&logo=cal.com&logoColor=white)](https://franprz.vercel.app/#booking)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-franprzdev-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/franprzdev)
 [![Email](https://img.shields.io/badge/Email-franciscoperezdeveloper@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:franciscoperezdeveloper@gmail.com)
